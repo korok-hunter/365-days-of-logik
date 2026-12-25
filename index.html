@@ -1,137 +1,71 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Logik</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            background: #F7F5F2;
-            color: #1F2937;
-            font-family: Georgia, serif;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        header {
-            background: #FFFFFF;
-            padding: 24px 8%;
-            border-bottom: 1px solid #E5E7EB;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        header h2 {
-            color: #4A6B82;
-            letter-spacing: 3px;
-            font-size: 17px;
-            margin: 0;
-        }
-
-        nav a {
-            color: #4B5563;
-            text-decoration: none;
-            margin-left: 20px;
-            font-size: 14px;
-            transition: color 0.2s;
-        }
-
-        nav a:hover {
-            color: #4A6B82;
-        }
-
-        main {
-            max-width: 900px;
-            width: 90%;
-            margin: 100px auto;
-            padding: 60px 30px;
-            text-align: center;
-            background: #FFFFFF;
-            border: 1px solid #E5E7EB;
-            border-radius: 6px;
-        }
-
-        .label {
-            color: #4A6B82;
-            letter-spacing: 4px;
-            font-size: 12px;
-        }
-
-        h1 {
-            color: #111827;
-            font-size: clamp(40px, 8vw, 76px);
-            margin: 25px 0;
-            font-weight: normal;
-        }
-
-        .description {
-            color: #4B5563;
-            font-size: 17px;
-            line-height: 1.8;
-            max-width: 600px;
-            margin: 0 auto 40px;
-        }
-
-        .button {
-            display: inline-block;
-            padding: 14px 30px;
-            background: #4A6B82;
-            border: 1px solid #4A6B82;
-            color: #FFFFFF;
-            text-decoration: none;
-            letter-spacing: 2px;
-            font-size: 12px;
-            border-radius: 4px;
-            transition: 0.2s;
-        }
-
-        .button:hover {
-            background: #3A5568;
-            border-color: #3A5568;
-            color: #FFFFFF;
-        }
-
-        footer {
-            margin-top: auto;
-            text-align: center;
-            background: #F3F4F6;
-            color: #6B7280;
-            padding: 30px;
-            border-top: 1px solid #E5E7EB;
-            font-size: 12px;
-        }
-    </style>
+    <!-- Connect external CSS file -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- HEADER -->
     <header>
-        <h2>365 DAYS OF LOGIK</h2>
+        <a href="index.html" class="logo">365 DAYS OF LOGIK</a>
 
+        <!-- Navigation links -->
         <nav>
             <a href="index.html">Home</a>
-            <a href="problem.html">Today</a>
+            <a href="problem.html">Problem</a>
             <a href="archives.html">Archives</a>
         </nav>
     </header>
 
+
+    <!-- MAIN CONTENT -->
     <main>
-        <a class="button" href="problem.html">
-            TODAY'S PROBLEM
-        </a>
+
+        <section class="page-heading">
+            <p class="label">SECTION LABEL</p>
+            <h1>Page Title</h1>
+            <p class="description">Page introduction goes here.</p>
+        </section>
+
+        <section class="content">
+
+            <!-- Main content goes here -->
+
+            <div class="content-panel">
+                <h2>Section Heading</h2>
+                <p>Your content goes here.</p>
+            </div>
+
+            <!-- Navigation button -->
+            <a href="problem.html" class="button">Continue</a>
+
+            <!-- JavaScript action button -->
+            <button type="button" id="example-button">
+                Example Action
+            </button>
+
+        </section>
+
     </main>
 
+
+    <!-- FOOTER -->
     <footer>
-        365 DAYS OF LOGIK · korok_hunter
+        365 DAYS OF LOGIK · PASSENGER ACCESS
     </footer>
+
+
+    <!-- Connect external JavaScript file -->
+    <script src="script.js"></script>
 
 </body>
 </html>
