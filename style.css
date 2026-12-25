@@ -8,7 +8,7 @@
 body {
   font-family: Arial, sans-serif;
   background-color: var(--bg);
-  color: var(--text)
+  color: var(--text);
   margin: 0;
 }
 section {
@@ -19,12 +19,12 @@ section {
   border-radius: 6px;
 }
 h1 {
-  color: #04AA6D;
+  color: var(--blue);
 }
 
 
 .button {
-  background:#04AA6D;
+  background: var(--blue);
   color:white;
   text-decoration: none;
   border:none;
