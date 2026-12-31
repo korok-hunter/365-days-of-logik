@@ -94,12 +94,10 @@ nav a:hover {
 ========================= */
 
 .hero {
-    max-width: 1050px;
-    margin: 30px auto 0;
-    padding: 40px 30px;
+    width: 100%;
+    padding: 50px 7% 40px;
 
-    background: #CCCCCC;
-    border: 2px solid var(--border);
+    background: #CCCCCC; /* Slightly darker concrete */
 
     display: flex;
     flex-direction: column;
