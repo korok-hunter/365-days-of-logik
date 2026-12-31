@@ -1,9 +1,18 @@
-
 const calendar = document.getElementById("calendar");
 
-const puzzleTitles = [
-    "Biscuits",
-    "Mirror"
+const problems = [
+    {
+        day: 1,
+        title: "Biscuits",
+        released: true,
+        file: "problems/day-01.html"
+    },
+    {
+        day: 2,
+        title: "Mirror",
+        released: false,
+        file: "problems/day-01.html"
+    }
 ];
 
 for (let day = 1; day <= 31; day++) {
@@ -12,7 +21,9 @@ for (let day = 1; day <= 31; day++) {
 
     button.classList.add("day");
 
-    const title = puzzleTitles[day - 1] || "Unreleased";
+    const problem = problems.find(p => p.day === day);
+
+    const title = problem ? problem.title : "Unreleased";
 
     button.innerHTML = `
         <span class="day-number">
@@ -26,13 +37,13 @@ for (let day = 1; day <= 31; day++) {
 
     button.addEventListener("click", () => {
 
-        alert(
-            `JANUARY ${day}\n\n` +
-            "Problem not released yet"
-        );
+        if (problem && problem.released) {
+            window.location.href = problem.file;
+        } else {
+            alert(`JANUARY ${day}\n\nProblem not released yet`);
+        }
 
     });
 
     calendar.appendChild(button);
-
 }
