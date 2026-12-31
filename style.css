@@ -47,7 +47,7 @@ header {
 }
 
 .logo {
-    color: var(--accent);
+    color: var(--text);
     text-decoration: none;
 
     font-family: "Courier New", Courier, monospace;
@@ -96,16 +96,10 @@ nav a:hover {
     justify-content: center;
     align-items: flex-start;
 
-    color: var(--text); /* Keeps hero text light over dark train image */
+    color: var(--text-on-bg); /* Keeps hero text light over dark train image */
     border-bottom: 2px solid var(--border);
 
-    background:
-        linear-gradient(
-            90deg,
-            rgba(27,30,33,0.96),
-            rgba(27,30,33,0.75)
-        ),
-        url("train.jpg") center/cover;
+    background: var(--background);
 }
 
 .eyebrow {
@@ -114,7 +108,6 @@ nav a:hover {
     font-family: "Courier New", Courier, monospace;
     font-size: 12px;
     font-weight: bold;
-    text-transform: uppercase;
 }
 
 h1 {
@@ -126,7 +119,7 @@ h1 {
 
 .hero-description {
     max-width: 500px;
-    color: var(--muted);
+    color: var(--text-on-bg);
     font-size: 17px;
 }
 
