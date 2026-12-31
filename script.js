@@ -2,11 +2,8 @@
 const calendar = document.getElementById("calendar");
 
 const puzzleTitles = [
-    "The Biscuit Problem",
-    "The Mirror Room",
-    "An Unusual Message",
-    "The Date",
-    "The Geometry of the Train"
+    "Biscuits",
+    "Mirror"
 ];
 
 for (let day = 1; day <= 31; day++) {
@@ -15,11 +12,11 @@ for (let day = 1; day <= 31; day++) {
 
     button.classList.add("day");
 
-    const title = puzzleTitles[day - 1] || "Passenger File";
+    const title = puzzleTitles[day - 1] || "Unreleased";
 
     button.innerHTML = `
         <span class="day-number">
-            ENTRY ${String(day).padStart(2, "0")}
+            DAY ${String(day).padStart(2, "0")}
         </span>
 
         <span class="day-title">
@@ -31,7 +28,7 @@ for (let day = 1; day <= 31; day++) {
 
         alert(
             `JANUARY ${day}\n\n` +
-            "This passenger file has not yet been opened."
+            "Problem not released yet"
         );
 
     });
