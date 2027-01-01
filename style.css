@@ -3,18 +3,18 @@
 :root {
     --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
 
-    --background: #DCDCDC;      /* Raw concrete page background */
-    --text-on-bg: #111111;      /* Dark ink for text on the concrete */
+    --background: #DCDCDC;
+    --text-on-bg: #111111;
 
-    --surface: #1b1e21;         /* Dark charcoal cards/containers */
-    --surface-light: #25292c;   /* Card hover surface */
+    --surface: #1b1e21;
+    --surface-light: #25292c;
 
-    --text: #e8e2d5;            /* Warm off-white text inside dark cards */
-    --muted: #9ca3af;           /* Secondary muted text inside dark cards */
+    --text: #e8e2d5;
+    --muted: #9ca3af;
 
-    --accent: #5c8aff;          /* Bright terminal blue for dark surfaces */
-    --accent-dark: #0000EE;     /* Classic hyperlink blue for light background */
-    --border: #111111;          /* Crisp dark borders */
+    --accent: #5c8aff;
+    --accent-dark: #0000EE;
+    --border: #111111;
 }
 
 * {
@@ -38,10 +38,6 @@ button, input, textarea, select {
     font-family: inherit;
 }
 
-
-/* =========================
-   HEADER
-========================= */
 
 header {
     display: flex;
@@ -88,16 +84,11 @@ nav a:hover {
     text-decoration: none;
 }
 
-
-/* =========================
-   TITLE
-========================= */
-
 .hero {
     width: 100%;
     padding: 50px 7% 40px;
 
-    background: #CCCCCC; /* Slightly darker concrete */
+    background: #CCCCCC;
 
     display: flex;
     flex-direction: column;
@@ -151,11 +142,6 @@ h1 {
     border-color: var(--border);
 }
 
-
-/* =========================
-   STATUS PANEL
-========================= */
-
 .status {
     max-width: 1050px;
     margin: 0 auto;
@@ -179,11 +165,6 @@ h1 {
     font-weight: 700;
 }
 
-
-/* =========================
-   CONTENT SECTIONS
-========================= */
-
 .content-section {
     max-width: 1050px;
     margin: 0 auto;
@@ -201,11 +182,6 @@ h2 {
     color: #333333;
     margin-top: 0;
 }
-
-
-/* =========================
-   JANUARY CALENDAR
-========================= */
 
 .calendar {
     display: grid;
@@ -246,11 +222,6 @@ h2 {
     font-size: 15px;
 }
 
-
-/* =========================
-   TRAIN ROOMS
-========================= */
-
 .room-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -273,11 +244,6 @@ h2 {
     background: var(--surface-light);
 }
 
-
-/* =========================
-   ARCHIVE DOCUMENTS
-========================= */
-
 .document {
     margin-top: 25px;
     padding: 22px;
@@ -299,11 +265,6 @@ h2 {
     margin-bottom: 0;
 }
 
-
-/* =========================
-   FOOTER
-========================= */
-
 footer {
     display: flex;
     justify-content: space-between;
@@ -317,11 +278,6 @@ footer {
 
     font-size: 12px;
 }
-
-
-/* =========================
-   MOBILE
-========================= */
 
 @media (max-width: 700px) {
     header {
